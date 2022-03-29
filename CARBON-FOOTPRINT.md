@@ -1,16 +1,22 @@
 
 # carbon footprint : 
-           ##  carbon footprint is the total carbon dioxide released due to your individual activities. 
+
+             carbon footprint is the total carbon dioxide released due to your individual activities. 
+
+
 # example for carbon footprint: 
-           ##   the carbon footprint of a bottle of water includes the carbon dioxide emitted during the manufacture of the bottle itself plus the amount emitted during the transportation of the bottle to the consumer.
+
+             the carbon footprint of a bottle of water includes the carbon dioxide emitted during the manufacture of the bottle itself plus the amount emitted during the transportation of the bottle to the consumer.
 
 
 
 # causes carbon footprint : 
-                   ##   Human activities are responsible for almost all of the increase in greenhouse gases in the atmosphere over the last 150 years. The largest source of greenhouse gas emissions from human activities in the United States is from burning fossil fuels for electricity, heat, and transportation. 
+
+                     Human activities are responsible for almost all of the increase in greenhouse gases in the atmosphere over the last 150 years. The largest source of greenhouse gas emissions from human activities in the United States is from burning fossil fuels for electricity, heat, and transportation. 
   
 
 # How to limit carbon footprint : 
+
  ## 1 Consume local and seasonal products (forget strawberries in winter) 
 ##  2 Limit meat consumption, especially beef. 
 ##  3 Select fish from sustainable fishing.
@@ -18,6 +24,7 @@
 ##  5 Make sure to buy only what you need, to avoid waste.
 
 # how to reduce the carbon footprint : 
+
 ##1. Recycle more
 Make a pledge to recycle your waste and take advantage of your local recycling facilities. If your municipality does not offer collection of recycling, find out where the nearest facility or drop-off point is. Make an effort to separate your plastic, paper, metal and glass waste in your home. 
 
