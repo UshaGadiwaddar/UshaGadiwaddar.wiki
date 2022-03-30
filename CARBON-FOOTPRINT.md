@@ -26,21 +26,21 @@
 # how to reduce the carbon footprint : 
 
 ##1. Recycle more
-Make a pledge to recycle your waste and take advantage of your local recycling facilities. If your municipality does not offer collection of recycling, find out where the nearest facility or drop-off point is. Make an effort to separate your plastic, paper, metal and glass waste in your home. 
+    Make a pledge to recycle your waste and take advantage of your local recycling facilities. If your municipality does not offer collection of recycling, find out where the nearest facility or drop-off point is. Make an effort to separate your plastic, paper, metal and glass waste in your home. 
 
 
 ## 2. Cut out plastic
-## The UN estimates that by 2050, there will be more plastic in the oceans than fish. Our consumption of plastic products and plastic packaging is unsustainable. Choose to use paper shopping bags, metal straws and plastic alternatives where possible. Shop at plastic-free stores and make a concerted effort to reduce your reliance on plastic. 
+     The UN estimates that by 2050, there will be more plastic in the oceans than fish. Our consumption of plastic products and plastic packaging is unsustainable. Choose to use paper shopping bags, metal straws and plastic alternatives where possible. Shop at plastic-free stores and make a concerted effort to reduce your reliance on plastic. 
 
 
 ## 3. Minimise food waste
-## There are a number of ways to reduce food waste. Food waste that gets put in a bin often ends up in a landfill and then decomposes, producing large volumes of methane in the process.
+     There are a number of ways to reduce food waste. Food waste that gets put in a bin often ends up in a landfill and then decomposes, producing large volumes of methane in the process.
 
 ## 4. Save water
-## Many South Africans are aware of the scarcity of water - residents in every province have battled with water shortages at some stage in recent years. Saving water is critical for South Africans, not only when there is a drought but every single day. Only flush the toilet when necessary.
+     Many South Africans are aware of the scarcity of water - residents in every province have battled with water shortages at some stage in recent years. Saving water is critical for South Africans, not only when there is a drought but every single day. Only flush the toilet when necessary.
 
 
 ## 5. Grow vegetables and herbs
-## Building on from the previous point, start to plant more in your garden. Do some research on local plant species and hardy flora that do not require too much water. These are the best options when planting seeds. 
+     Building on from the previous point, start to plant more in your garden. Do some research on local plant species and hardy flora that do not require too much water. These are the best options when planting seeds. 
 
 
